@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>ShopHub</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container nav">
+
+<h1>ShopHub</h1>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#products">
+Products</a>
+
+<a href="#cart">
+Cart
+(<span id="count">0</span>)
+
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h2>
+
+Modern Shopping Experience
+
+</h2>
+
+<p>
+
+Find amazing products at great prices.
+
+</p>
+
+</div>
+
+</section>
+
+<section
+class="container">
+
+<input
+type="text"
+id="search"
+placeholder="Search products...">
+
+</section>
+
+<section
+class="container">
+
+<div
+id="products"
+class="grid">
+
+</div>
+
+</section>
+
+<section
+class="container"
+id="cart">
+
+<h2>
+
+Shopping Cart
+
+</h2>
+
+<div id="cartItems">
+
+Empty Cart
+
+</div>
+
+<h3>
+
+Total:
+₹<span id="total">0</span>
+
+</h3>
+
+</section>
+
+<script src="products.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
